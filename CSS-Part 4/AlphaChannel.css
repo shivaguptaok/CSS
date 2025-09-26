@@ -1,0 +1,9 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: rgba(75, 175, 175, 1);
+}
+#opacity{
+    background-color: rgb(120, 150, 100);
+    opacity: 0.5;
+}

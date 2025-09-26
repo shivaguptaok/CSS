@@ -1,0 +1,42 @@
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+    animation: fontshort 2s ease-in 0s 3 normal;
+}
+@keyframes fontshort{
+    from{
+        font-size: 20px;
+    }
+    to{
+        font-size: 40px;
+    }
+}
+#box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+    animation: colorshort 2s ease-in 0s infinite alternate;
+}
+@keyframes colorshort{
+    from{
+        background-color: green;
+    }
+    to{
+       background-color: yellow;
+    }
+}
+.width{
+    height: 100px;
+    width: 300px;
+    background-color: black;
+    animation: widthshort 5s ease-in 0s 3 alternate;
+}
+@keyframes widthshort{
+    from{
+        width: 10px;
+    }
+    to{
+        width: 1000px;
+    }
+}

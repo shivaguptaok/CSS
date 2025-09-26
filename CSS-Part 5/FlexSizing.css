@@ -1,0 +1,106 @@
+#container1 {
+    height: 600px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+#orange{
+    align-self: flex-start;
+    flex-basis: 50px;
+}
+#blue{
+    flex-basis: 400px;
+}
+
+#container2 {
+    height: 600px;
+    width: 80%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    align-content: flex-end;
+}
+#blue2{
+    flex-grow: 1;
+}
+#orange2{
+    flex-grow: 2;
+    max-width: 400px;
+}
+#container3 {
+    height: 600px;
+    width: 60%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    /*flex-wrap: wrap;*/
+    justify-content: flex-start;
+    align-content: flex-start;
+}
+#blue3{
+    flex-shrink: 2;
+}
+#orange3{
+    flex-shrink: 1;
+}
+#container4 {
+    height: 600px;
+    width: 60%;
+    background-color: azure;
+    margin: 10px auto;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    /*flex-wrap: wrap;*/
+    justify-content: flex-start;
+    align-content: flex-start;
+}
+#blue4{
+    flex: 2 2 400px;
+}
+#orange4{
+    flex-grow: 2;
+}
+h1 {
+    text-align: center;
+}
+
+#container1 div {
+    height: 100px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
+#container2 div {
+    height: 100px;
+    width: 50px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
+#container3 div {
+    height: 100px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
+#container4 div {
+    height: 100px;
+    width: 50px;
+    color: white;
+    text-align: center;
+    font-size: 1.5em;
+}
